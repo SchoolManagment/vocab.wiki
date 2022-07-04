@@ -15,10 +15,16 @@ Edit Configuration Files
 Please copy the file `.env.example` to `.env` and edit the file
 
 # Step 4
+Generate App Key
+```bash
+php artisan key:generate
+```
+
+# Step 5
 Migrating database tables:
 ```bash
 php artisan migrate
 ```
 
-# Step 5
+# Step 6
 Open your Vocabular Trainer and enjoy it.
